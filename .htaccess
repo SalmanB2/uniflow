@@ -1,0 +1,5 @@
+# Apache (XAMPP) hardening – no folder listings, and never serve SQL / docs / logs directly.
+Options -Indexes
+<FilesMatch "\.(sql|md|log|ini|bak)$">
+  Require all denied
+</FilesMatch>
